@@ -1,0 +1,1 @@
+# chatgpt-basicStyle-application
